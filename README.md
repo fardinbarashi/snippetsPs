@@ -22,14 +22,6 @@ A collection of PowerShell scripts written for specific tasks. Most were made to
 
 ---
 
-## Before you run a script
-
-- Read the script and change paths, names and settings for your environment.
-- Test in a non-production environment first.
-- Run with the permissions the script needs, and no more.
-
----
-
 <p align="center">
   Made by <a href="https://www.linkedin.com/in/fardin-barashi-a56310a2/">Fardin Barashi</a> · <a href="LICENSE">License</a>
 </p>
